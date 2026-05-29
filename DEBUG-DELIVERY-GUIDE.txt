@@ -1,0 +1,15 @@
+Этот архив — версия two-way chat inbox с исправленной диагностикой доставки.
+Что изменено:
+- app/api/chat/route.ts теперь возвращает channels/debug и НЕ притворяется, что всё отправлено, если Telegram/email не сработали.
+- lib/notifications.ts теперь возвращает подробную причину ошибки по Telegram/email/webhook.
+- app/api/contact/route.ts уже честно показывает, сработали ли каналы.
+
+Как проверять:
+1) оставь только Telegram в .env.local
+2) npm run dev
+3) отправь сообщение в чат
+4) в Network смотри POST /api/chat -> Response:
+   - channels.telegram true/false
+   - debug.telegram.error
+
+Если telegram = false, проверь debug.telegram.error.

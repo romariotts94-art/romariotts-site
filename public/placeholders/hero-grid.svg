@@ -1,0 +1,20 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1200" fill="#09090B"/>
+  <rect opacity="0.35" x="140" y="120" width="620" height="860" rx="30" fill="url(#paint0_linear_1_4)"/>
+  <rect opacity="0.4" x="840" y="240" width="560" height="720" rx="30" fill="url(#paint1_linear_1_4)"/>
+  <path opacity="0.55" d="M0 930C240 780 403 730 606 768C842 812 980 1026 1247 1033C1373 1037 1491 1007 1600 958V1200H0V930Z" fill="url(#paint2_linear_1_4)"/>
+  <defs>
+    <linearGradient id="paint0_linear_1_4" x1="140" y1="120" x2="760" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B4BCFF" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#3A3E5D" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_1_4" x1="840" y1="240" x2="1400" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F1E8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#3A3E5D" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_1_4" x1="800" y1="768" x2="800" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#181A24" stop-opacity="0"/>
+      <stop offset="1" stop-color="#08080A"/>
+    </linearGradient>
+  </defs>
+</svg>
